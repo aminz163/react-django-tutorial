@@ -1,0 +1,3 @@
+GET https://api.parkassist.com/bujairi/v2/bays
+Accept: application/json
+Authorization: Basic YXBpLWJ1amFpcmk6MDNZVmVObDV1VVNQN2VRVw==
