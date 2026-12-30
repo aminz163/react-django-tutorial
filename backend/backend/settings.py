@@ -155,6 +155,6 @@ DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
 
 CORS_ALLOWED_ORIGINS = [
     "http://localhost:5173",   # Vite; use port 3000 for Create React App
-    "https://your-frontend.onrender.com",
+    "https://react-django-tutorial-1.onrender.com",
 ]
 CORS_ALLOWS_CREDENTIALS = True
